@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Пельменная «Три Ступеньки» в Тюмени. Домашняя кухня, ручная лепка, меню и контакты.">
+  <title>Три Ступеньки — пельменная в Тюмени</title>
+
+  <link rel="preconnect" href="https://media.uprock.school" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <a class="brand-mark" href="#home" aria-label="Три Ступеньки — на главную"><img src="assets/logo-tri-stupenki.png" alt="Логотип пельменной Три Ступеньки"></a>
+
+    <nav class="main-nav" aria-label="Главная навигация">
+      <a class="nav-link is-active" href="#home" data-section="home">Главная</a>
+      <a class="nav-link" href="#menu" data-section="menu">Меню</a>
+      <a class="nav-link" href="#route" data-section="route">Маршрут</a>
+      <a class="nav-link" href="#contacts" data-section="contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-section section-home" id="home" aria-labelledby="home-title">
+      <div class="home-texture" aria-hidden="true"></div>
+      <svg class="branch branch-top" viewBox="0 0 220 260" fill="none" aria-hidden="true">
+        <path d="M12 245C70 187 95 130 118 22M62 184C35 157 20 140 9 113M84 139C118 139 143 126 166 104M100 91C72 83 54 65 45 43M117 48C145 48 169 37 185 17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M12 113C-3 86 5 63 30 58C42 80 35 101 12 113ZM62 184C32 183 18 165 26 143C51 146 66 162 62 184ZM166 104C166 77 184 61 208 70C205 94 190 107 166 104ZM45 43C33 17 43 0 67 1C74 24 64 39 45 43ZM185 17C190 -1 208 -8 221 5C214 25 199 31 185 17Z" fill="currentColor" fill-opacity=".16" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <svg class="branch branch-bottom" viewBox="0 0 240 220" fill="none" aria-hidden="true">
+        <path d="M10 208C78 171 117 117 220 10M74 167C55 139 52 115 67 96M123 122C116 91 124 67 147 52M166 77C164 48 179 28 205 25" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M67 96C42 97 28 82 34 59C57 62 71 75 67 96ZM147 52C128 31 134 11 157 1C173 21 169 40 147 52ZM205 25C204 3 220 -10 240 -2C237 18 223 28 205 25Z" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+
+      <div class="section-inner home-inner reveal">
+        <p class="eyebrow">ПЕЛЬМЕННАЯ · ТЮМЕНЬ</p>
+        <h1 class="script-heading hero-title" id="home-title">Три Ступеньки</h1>
+        <p class="hero-lead">Домашняя кухня и ручная лепка</p>
+        <div class="hero-divider" aria-hidden="true"><span></span><i></i><span></span></div>
+        <p class="hero-caption">Готовим пельмени и вареники с любовью к домашней кухне и традиционным вкусам.</p>
+        <a class="primary-link hero-link" href="#menu">Посмотреть меню <span aria-hidden="true">↗</span></a>
+      </div>
+      <span class="section-index" aria-hidden="true">01 / 04</span>
+    </section>
+
+    <section class="page-section section-menu" id="menu" aria-labelledby="menu-title">
+      <div class="section-inner menu-inner reveal">
+        <div class="section-heading-wrap">
+          <p class="eyebrow">ПРИГОТОВЛЕНО С ЗАБОТОЙ</p>
+          <h2 class="script-heading section-title" id="menu-title">Наше меню</h2>
+          <p class="section-description">Выбирайте любимые блюда — от домашних пельменей до сытных обедов и полуфабрикатов.</p>
+        </div>
+        <div class="menu-filters" id="menu-filters" aria-label="Фильтр категорий меню">
+          <button class="filter-button is-selected" type="button" data-filter="all" aria-pressed="true">Всё меню</button>
+          <button class="filter-button" type="button" data-filter="dumplings" aria-pressed="false">Пельмени и вареники</button>
+          <button class="filter-button" type="button" data-filter="soups" aria-pressed="false">Супы</button>
+          <button class="filter-button" type="button" data-filter="second" aria-pressed="false">Вторые блюда</button>
+          <button class="filter-button" type="button" data-filter="salads" aria-pressed="false">Салаты</button>
+          <button class="filter-button" type="button" data-filter="drinks" aria-pressed="false">Напитки</button>
+          <button class="filter-button" type="button" data-filter="cutlets" aria-pressed="false">Котлеты</button>
+          <button class="filter-button" type="button" data-filter="sides" aria-pressed="false">Гарниры</button>
+          <button class="filter-button" type="button" data-filter="frozen" aria-pressed="false">Полуфабрикаты</button>
+        </div>
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+        <p class="menu-note">Цены указаны в рублях. Актуальность наличия блюд уточняйте при заказе.</p>
+      </div>
+      <span class="section-index" aria-hidden="true">02 / 04</span>
+    </section>
+
+    <section class="page-section section-route" id="route" aria-labelledby="route-title">
+      <div class="section-inner route-inner reveal">
+        <div class="route-copy">
+          <p class="eyebrow">ЗАХОДИТЕ В ГОСТИ</p>
+          <h2 class="script-heading section-title" id="route-title">Как нас найти</h2>
+          <p class="route-address">ул. Николая Гондатти, 7/1<br>Тюмень</p>
+          <p class="route-hint">На карте можно перемещать её, приближать и смотреть маршрут до нас.</p>
+          <a class="primary-link route-link" href="https://go.2gis.com/xECFG" target="_blank" rel="noopener noreferrer">
+            Построить маршрут <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="map-card">
+          <div class="map-card-heading"><span class="map-dot"></span>Мы на карте 2ГИС</div>
+          <div class="map-frame" id="tri-stupenki-map" aria-label="Интерактивная карта 2ГИС с расположением пельменной">
+            <script src="https://widgets.2gis.com/js/DGWidgetLoader.js"></script>
+            <script>
+              new DGWidgetLoader({
+                width: 1100,
+                height: 520,
+                borderColor: 'transparent',
+                pos: { lat: 57.111227, lon: 65.574252, zoom: 16 },
+                opt: { city: 'tyumen' },
+                org: [{ id: '70000001061258724' }]
+              });
+            </script>
+          </div>
+        </div>
+      </div>
+      <span class="section-index" aria-hidden="true">03 / 04</span>
+    </section>
+
+    <section class="page-section section-contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="contact-texture" aria-hidden="true"></div>
+      <div class="section-inner contacts-inner reveal">
+        <p class="eyebrow">БУДЕМ РАДЫ ВАШЕМУ СООБЩЕНИЮ</p>
+        <h2 class="script-heading section-title" id="contacts-title">Свяжитесь с нами</h2>
+        <p class="contacts-description">Заказать, уточнить меню или задать вопрос — мы на связи.</p>
+        <div class="contact-list" id="contact-list"></div>
+        <p class="contact-bottomline">«Три Ступеньки» · Тюмень</p>
+      </div>
+      <span class="section-index" aria-hidden="true">04 / 04</span>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
